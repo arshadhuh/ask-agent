@@ -2,7 +2,7 @@
 
 A read-only, research-first answer agent for [OpenCode](https://opencode.ai).
 
-Made for **OpenChamber (OpenCode) on Windows** — works anywhere OpenCode runs.
+Made for **[OpenChamber](https://openchamber.dev) ([OpenCode](https://opencode.ai)) on Windows** — works anywhere OpenCode runs.
 
 Ask researches your question on the web, reads primary sources, checks your code and machine, then answers with clear, cited, visual replies. It never changes your files or settings.
 
