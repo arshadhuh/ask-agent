@@ -1,6 +1,8 @@
 # Ask Agent
 
-A read-only, research-first answer agent for [OpenCode](https://opencode.ai).
+**Your AI harness needs more than Plan and Build — it needs an agent for asking questions.**
+
+Ask is a read-only, research-first answer agent for [OpenCode](https://opencode.ai).
 
 Made for **[OpenChamber](https://openchamber.dev) ([OpenCode](https://opencode.ai)) on Windows** — works anywhere OpenCode runs.
 
