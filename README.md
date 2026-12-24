@@ -39,6 +39,28 @@ mkdir -p ~/.config/opencode/agents
 curl -fsSL https://raw.githubusercontent.com/arshadhuh/ask-agent/main/agents/ask.md -o ~/.config/opencode/agents/ask.md
 ```
 
+## Get the most out of Ask
+
+Ask works out of the box. Two optional additions make it stronger:
+
+- **Web search** — Ask's main research tool. Allow it when OpenCode first asks, or connect a provider with `/connect`.
+- **Context7 (free MCP)** — up-to-date library and API docs for coding questions. Merge this into `~/.config/opencode/opencode.json`:
+
+```json
+{
+  "mcp": {
+    "servers": {
+      "context7": {
+        "type": "remote",
+        "url": "https://mcp.context7.com/mcp"
+      }
+    }
+  }
+}
+```
+
+A free API key from [context7.com/dashboard](https://context7.com/dashboard) is optional and raises rate limits.
+
 ## Use
 
 Select **Ask** as the agent in OpenCode or OpenChamber, then ask anything. It uses the models and tools your OpenCode already has — no extra keys needed.
